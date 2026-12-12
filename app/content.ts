@@ -5,7 +5,7 @@ export const site = {
   role: "Full-Stack Developer",
   location: "Hyderabad, Pakistan",
   // Change this once Vercel gives you the final address (or you add a custom domain).
-  url: "https://hannanrehman.vercel.app",
+  url: "https://hannan-rehman.vercel.app",
   email: "hannanrehman4@gmail.com",
   phoneDisplay: "+92 346 6789560",
   whatsapp: "https://wa.me/923466789560",
