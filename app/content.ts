@@ -90,8 +90,7 @@ export const projects: Project[] = [
       "Waiting list for closed cohorts, cohort dates with places left, and the legal pages the business needs.",
       "Built remotely with the UK client, with close attention to who can see applicant data.",
     ],
-    // If the site is live and the client is happy for you to link it, add:
-    // link: { href: "https://...", label: "Visit site" },
+    link: { href: "https://medret.co.uk", label: "Visit medret.co.uk" },
   },
   {
     name: "Agri Vision: crop disease detection",
@@ -105,6 +104,7 @@ export const projects: Project[] = [
       "EfficientDet-D0 came out on top and runs in the app. Users upload a photo and get boxes, labels and confidence scores.",
       "FastAPI back end covered by 22 API tests plus browser tests at desktop and phone sizes.",
     ],
+    link: { href: "https://agri-vision-fl.streamlit.app/", label: "Try the live app" },
   },
   {
     name: "Applicant portal",
@@ -145,6 +145,7 @@ export const projects: Project[] = [
     summary:
       "The front end of an online store with product listing pages, deployed on Vercel as each feature is finished.",
     points: [],
+    link: { href: "https://stride-storefront-peach.vercel.app/", label: "View the store" },
   },
 ];
 
