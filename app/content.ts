@@ -122,7 +122,7 @@ export const projects: Project[] = [
       alt: "Applicant portal screen showing an application in review with a progress tracker",
       caption: "Interface concept with sample data.",
     },
-    link: { href: "/demo/applicant-portal/", label: "Try the live demo" },
+    link: { href: "/demo/applicant-portal", label: "Try the live demo" },
   },
   {
     name: "Admin dashboard for records",
