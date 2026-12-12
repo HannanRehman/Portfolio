@@ -113,6 +113,7 @@ export const projects: Project[] = [
     summary:
       "An application portal where applicants submit a form and follow its progress, and staff review, update status and leave notes.",
     points: [
+      "Clickable demo: switch between the applicant and admin views, change an application's status and see it update for the applicant.",
       "Clear next step for the applicant instead of a cluttered dashboard.",
       "Searchable admin records with status changes and applicant-visible notes.",
     ],
@@ -121,6 +122,7 @@ export const projects: Project[] = [
       alt: "Applicant portal screen showing an application in review with a progress tracker",
       caption: "Interface concept with sample data.",
     },
+    link: { href: "/demo/applicant-portal/", label: "Try the live demo" },
   },
   {
     name: "Admin dashboard for records",
