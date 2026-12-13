@@ -16,7 +16,7 @@ export const DATA = {
   url: "https://hannan-rehman.vercel.app",
   location: "Hyderabad, Pakistan",
   locationLink: "https://www.google.com/maps/place/Hyderabad,+Sindh",
-  avatarUrl: "", // add your photo as public/me.jpg, then set this to "/me.jpg"
+  avatarUrl: "/me.jpg",
   description:
     "Full-stack developer in Hyderabad, Pakistan. I build websites, web apps and SaaS products, and I keep existing sites running.",
   summary:
