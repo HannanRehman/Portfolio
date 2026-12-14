@@ -1,6 +1,7 @@
 import BlurFade from "@/components/magicui/blur-fade";
 import SectionHeading from "@/components/section/section-heading";
 import { DATA } from "@/data/resume";
+import { MagicCard } from "@/components/magicui/magic-card";
 import { AppWindow, Globe, Layers, Wrench } from "lucide-react";
 
 const ICONS = [Globe, AppWindow, Wrench, Layers];
@@ -19,13 +20,15 @@ export default function ServicesSection() {
           const Icon = ICONS[id % ICONS.length];
           return (
             <BlurFade key={service.title} delay={BLUR_FADE_DELAY * 6 + id * 0.05} className="h-full">
-              <div className="h-full border border-border rounded-xl p-5 flex flex-col gap-3 bg-card">
-                <div className="size-9 rounded-lg border bg-muted flex items-center justify-center">
-                  <Icon className="size-4 text-foreground" aria-hidden />
+              <MagicCard className="h-full">
+              <div className="h-full p-5 flex flex-col gap-3">
+                <div className="size-9 rounded-lg border bg-primary/10 flex items-center justify-center">
+                  <Icon className="size-4 text-primary" aria-hidden />
                 </div>
                 <h3 className="font-semibold">{service.title}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">{service.description}</p>
               </div>
+              </MagicCard>
             </BlurFade>
           );
         })}

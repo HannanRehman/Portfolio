@@ -19,6 +19,10 @@ export const DATA = {
   avatarUrl: "/me.jpg",
   description:
     "Full-stack developer in Hyderabad, Pakistan. I build websites, web apps and SaaS products, and I keep existing sites running.",
+  available: true, // set to false to hide the "Available for new projects" badge
+  heroWords: ["websites", "web apps", "SaaS products", "online stores"],
+  heroText:
+    "Full-stack developer in Hyderabad, Pakistan, working with React, Next.js and Supabase. I also fix and update sites you already have.",
   summary:
     "I'm a Software Engineering graduate from Mehran UET. Since 2024 I've worked in an agency web team, done IT internships at two companies, and taken on freelance projects for clients in Pakistan and abroad. Most of my work is in **React, Next.js and TypeScript**, with Supabase or Node.js on the back end.\n\nThe project I'm proudest of is [MedRet](https://medret.co.uk), a live platform for a UK company that places international doctors in London NHS hospitals: applicant accounts, multi-step applications, secure document uploads and a staff admin area. I like taking a project from the first conversation to a deployed site, and I don't mind the unglamorous parts either, like chasing bugs and keeping live sites stable.",
 

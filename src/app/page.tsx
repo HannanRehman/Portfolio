@@ -5,6 +5,7 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { DATA } from "@/data/resume";
 import Link from "next/link";
 import Markdown from "react-markdown";
+import { WordRotate } from "@/components/magicui/word-rotate";
 import ContactSection from "@/components/section/contact-section";
 import ProcessSection from "@/components/section/process-section";
 import ProjectsSection from "@/components/section/projects-section";
@@ -21,16 +22,35 @@ export default function Page() {
         <div className="mx-auto w-full max-w-2xl space-y-8">
           <div className="gap-2 gap-y-6 flex flex-col md:flex-row justify-between">
             <div className="gap-2 flex flex-col order-2 md:order-1">
+              {DATA.available && (
+                <BlurFade delay={BLUR_FADE_DELAY}>
+                  <a
+                    href="#contact"
+                    className="inline-flex w-fit items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-3 py-1 text-xs font-medium text-primary mb-2 hover:bg-primary/15 transition-colors"
+                  >
+                    <span className="relative flex size-2">
+                      <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-500 opacity-75 motion-reduce:animate-none" />
+                      <span className="relative inline-flex size-2 rounded-full bg-emerald-500" />
+                    </span>
+                    Available for new projects
+                  </a>
+                </BlurFade>
+              )}
               <BlurFadeText
                 delay={BLUR_FADE_DELAY}
                 className="text-3xl font-semibold tracking-tighter sm:text-4xl lg:text-5xl"
                 yOffset={8}
                 text={`Hi, I'm ${DATA.name.split(" ")[0]}`}
               />
+              <BlurFade delay={BLUR_FADE_DELAY * 2}>
+                <p className="text-xl font-semibold tracking-tight sm:text-2xl lg:text-3xl">
+                  I build <WordRotate words={DATA.heroWords} className="text-primary" />
+                </p>
+              </BlurFade>
               <BlurFadeText
-                className="text-muted-foreground max-w-[600px] md:text-lg lg:text-xl"
-                delay={BLUR_FADE_DELAY}
-                text={DATA.description}
+                className="text-muted-foreground max-w-[600px] md:text-lg"
+                delay={BLUR_FADE_DELAY * 2}
+                text={DATA.heroText}
               />
               <BlurFade delay={BLUR_FADE_DELAY * 2}>
                 <div className="flex flex-wrap items-center gap-3 mt-3">
@@ -73,7 +93,7 @@ export default function Page() {
             <h2 className="text-xl font-bold">About</h2>
           </BlurFade>
           <BlurFade delay={BLUR_FADE_DELAY * 4}>
-            <div className="prose max-w-full text-pretty font-sans leading-relaxed text-muted-foreground dark:prose-invert">
+            <div className="prose max-w-full text-pretty font-sans leading-relaxed text-muted-foreground dark:prose-invert prose-a:text-primary prose-a:decoration-primary/40 prose-strong:text-foreground">
               <Markdown>{DATA.summary}</Markdown>
             </div>
           </BlurFade>

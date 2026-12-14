@@ -3,6 +3,7 @@
 
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
+import { MagicCard } from "@/components/magicui/magic-card";
 import { ArrowUpRight } from "lucide-react";
 import { useState } from "react";
 import Markdown from "react-markdown";
@@ -54,13 +55,9 @@ export function ProjectCard({
   className,
 }: Props) {
   return (
-    <div
-      className={cn(
-        "flex flex-col h-full border border-border rounded-xl overflow-hidden hover:ring-2 cursor-pointer hover:ring-muted transition-all duration-200",
-        className
-      )}
-    >
-      <div className="relative shrink-0">
+    <MagicCard className={cn("h-full", className)}>
+    <div className="flex flex-col h-full rounded-xl overflow-hidden p-px">
+      <div className="relative shrink-0 rounded-t-[calc(var(--radius-xl)-1px)] overflow-hidden">
         <a
           href={href || "#"}
           target={href?.startsWith("http") ? "_blank" : undefined}
@@ -138,5 +135,6 @@ export function ProjectCard({
         )}
       </div>
     </div>
+    </MagicCard>
   );
 }
